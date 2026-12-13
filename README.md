@@ -36,9 +36,9 @@ streamlit run streamlit_app.py --server.port 8518
 
 - Streamlit app：`streamlit_app.py`
 - Python 依賴：`requirements.txt`
-- 現場訓練輸入：`06_交付物/ai_rag_annotation_expanded_824/annotation_workbook_ai_assumed.csv`
-- RAG 相似案例輸入：`06_交付物/ai_rag_annotation_expanded_824/rag_similar_cases.csv`
-- Streamlit 驗證腳本：`04_執行稿/validate_streamlit_app.py`
+- 現場訓練輸入：案件標註資料（CSV）
+- RAG 相似案例輸入：案件標註資料（CSV）
+- Streamlit 驗證腳本：驗證腳本
 
 ## 現場訓練
 
@@ -56,13 +56,13 @@ Streamlit 開啟後不會自動訓練模型。請在左側側欄按「現場訓�
 ## 測試
 
 ```powershell
-python .\04_執行稿\validate_streamlit_app.py
+python validate_streamlit_app.py
 ```
 
 驗證結果會輸出到：
 
-- `05_測試與驗證/streamlit_app_validation.json`
-- `05_測試與驗證/streamlit_app_validation.md`
+- 驗證結果輸出
+- 驗證結果輸出
 
 ## 限制
 
